@@ -5,7 +5,7 @@ import{Button} from'./j.jsx';
 import{User} from'./j.jsx';
 import './App.css';
 
-
+import {Headr,Cobntent,Footer,Praduc,Students} from'./les4.jsx'; 
 
 function App() {
   
@@ -19,12 +19,12 @@ function App() {
       <button onClick={() => setSon(son+1) }>+</button>
       </div>
        
-    <Madina />
-    <Card />
-    <Button />
-    <User />
    
-      
+    <Headr />
+    <Cobntent />
+    <Footer />
+    <Praduc />
+      <Students />
     </div>
   );
 }
